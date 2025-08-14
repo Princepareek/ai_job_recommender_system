@@ -1,5 +1,7 @@
 import streamlit as st
 from src.retriever import JobRetriever
+from dotenv import load_dotenv
+load_dotenv()
 
 st.set_page_config(page_title="AI Job Recommender", layout="wide")
 
